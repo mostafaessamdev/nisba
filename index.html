@@ -186,7 +186,7 @@ function renderRows(){
      <td><div class="who"><b style="font-weight:600">${esc(r.name)}</b><small>${esc(r.region)} · تارجت ${num(r.target)}</small></div></td>
      <td class="n">${num(r.sales)}</td>
      <td class="n" style="color:var(--muted)">${r.returns?num(r.returns):'—'}</td>
-     <td><span class="badge b-mute">${rateOf(r)}٪</span>${hitTarget(r)?' <span class="badge b-acc">+١٪ تارجت</span>':''}</td>
+     <td><span class="badge b-mute">${rateOf(r)}٪</span>${hitTarget(r)?' <span class="badge b-acc">+1٪ تارجت</span>':''}</td>
      <td class="n" style="font-weight:600">${money(comm(r))}</td>
      <td>${r.paid?'<span class="badge b-ok">اتصرفت</span>':'<span class="badge b-warn">مستحقة</span>'}</td>
      <td class="n" style="white-space:nowrap">${r.paid?'':`<button class="btn primary sm" data-pay="${r.id}" type="button">اعتماد الصرف</button>`}</td>
